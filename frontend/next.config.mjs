@@ -1,2 +1,2 @@
-export default {, trailingSlash: true, experimental: { cpus: 2 } };
+export default { trailingSlash: true, experimental: { cpus: 2 } };
 
